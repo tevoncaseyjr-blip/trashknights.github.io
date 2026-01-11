@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trash Knights Junk Removal | Omaha</title>
+  <meta name="description" content="Fast, friendly junk removal in Omaha and surrounding areas. Same-day or next-day pickups. Upfront pricing." />
+  <style>
+    :root{
+      --bg:#f6f1e6;
+      --ink:#0f1a2b;
+      --muted:#445064;
+      --accent:#1b3f8b;
+      --gold:#c9a227;
+      --card:#ffffff;
+      --line:rgba(15,26,43,.12);
+      --radius:16px;
+      --max:1050px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 60px;}
+    header{
+      position:sticky; top:0;
+      background:rgba(246,241,230,.85);
+      backdrop-filter: blur(10px);
+      border-bottom:1px solid var(--line);
+      z-index:10;
+    }
+    .nav{
+      max-width:var(--max); margin:0 auto;
+      padding:14px 18px;
+      display:flex; gap:14px; align-items:center; justify-content:space-between;
+    }
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px}
+    .badge{
+      width:12px; height:12px; border-radius:999px;
+      background:linear-gradient(135deg,var(--accent),var(--gold));
+      box-shadow:0 0 0 4px rgba(27,63,139,.12);
+    }
+    .nav a{ text-decoration:none; font-weight:600; color:var(--muted); }
+    .navlinks{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end}
+    .btn{
+      display:inline-block;
+      padding:12px 16px;
+      border-radius:999px;
+      background:var(--accent);
+      color:white;
+      text-decoration:none;
+      font-weight:700;
+      border:1px solid rgba(255,255,255,.15);
+    }
+    .btn.secondary{
+      background:transparent;
+      color:var(--accent);
+      border:1px solid rgba(27,63,139,.35);
+    }
+    .hero{
+      padding:42px 0 12px;
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:22px;
+      align-items:start;
+    }
+    @media (max-width:900px){ .hero{grid-template-columns:1fr} .navlinks{gap:10px} }
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: 0 10px 26px rgba(15,26,43,.06);
+    }
+    h1{margin:0 0 10px; font-size:42px; line-height:1.05; letter-spacing:-.6px}
+    .sub{color:var(--muted); font-size:16px; margin:0 0 18px}
+    .chips{display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 0}
+    .chip{
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      color:var(--muted);
+      background:rgba(255,255,255,.6);
+      font-weight:600;
+      font-size:13px;
+    }
+    .section{margin-top:22px}
+    .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    @media (max-width:900px){ .grid2{grid-template-columns:1fr} }
+    h2{margin:0 0 10px; font-size:22px; letter-spacing:-.2px}
+    ul{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    .muted{color:var(--muted)}
+    .kicker{font-weight:800; color:var(--accent); letter-spacing:.2px; font-size:13px; text-transform:uppercase}
+    .callout{
+      border-left:4px solid var(--gold);
+      padding:10px 12px;
+      background:rgba(201,162,39,.08);
+      border-radius:12px;
+      color:var(--muted);
+    }
+    .formrow{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+    @media (max-width:900px){ .formrow{grid-template-columns:1fr} }
+    input, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      font:inherit;
+      background:white;
+    }
+    textarea{min-height:110px; resize:vertical}
+    .small{font-size:12px; color:var(--muted)}
+    footer{margin-top:26px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="brand"><span class="badge"></span> Trash Knights Junk Removal</div>
+    <div class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#quote">Get a Quote</a>
+      <a class="btn" href="tel:+1-000-000-0000">Call/Text</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="kicker">Omaha & surrounding areas</div>
+      <h1>Fast, friendly junk removal. No headaches.</h1>
+      <p class="sub">
+        Same-day or next-day pickups when available. Upfront pricing. We do the heavy lifting and clean up after.
+      </p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn" href="tel:+1-000-000-0000">Call/Text: (000) 000-0000</a>
+        <a class="btn secondary" href="#quote">Get a Fast Quote</a>
+      </div>
+      <div class="chips">
+        <div class="chip">Transparent pricing</div>
+        <div class="chip">Truck + trailer capacity</div>
+        <div class="chip">Responsible disposal</div>
+        <div class="chip">Residential + small business</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Quick Quote</h2>
+      <p class="muted" style="margin-top:6px;">Text a photo for the fastest quote.</p>
+      <div class="callout">
+        <strong>Text photos to:</strong> (000) 000-0000<br/>
+        <span class="small">Include your zip code + a brief list of items.</span>
+      </div>
+      <div class="section">
+        <div class="muted"><strong>Service Area:</strong> Omaha, La Vista, Papillion, Bellevue, Ralston, and nearby.</div>
+        <div class="muted" style="margin-top:8px;"><strong>Hours:</strong> Mon–Sat (set your hours)</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section grid2">
+    <div class="card">
+      <h2>What we haul</h2>
+      <ul>
+        <li>Furniture (couches, dressers, tables)</li>
+        <li>Appliances (washers, dryers, fridges)</li>
+        <li>Garage + basement cleanouts</li>
+        <li>Yard debris (bagged/stacked)</li>
+        <li>Moving leftovers + general clutter</li>
+      </ul>
+      <p class="small" style="margin-top:10px;">Not sure if we take it? Send a photo.</p>
+    </div>
+
+    <div class="card">
+      <h2>How it works</h2>
+      <ol class="muted" style="margin:10px 0 0; padding-left:18px;">
+        <li>Text a photo of what you want removed</li>
+        <li>Get a quote + time window</li>
+        <li>We haul it away and sweep up</li>
+      </ol>
+      <div class="section callout">
+        <strong>Need same-day?</strong> Text early. Availability changes fast.
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section card">
+    <h2>Simple load-based pricing</h2>
+    <p class="muted" style="margin-top:6px;">
+      Pricing depends on volume, weight, and access (stairs, distance, etc.). Text a photo for an exact quote.
+    </p>
+    <div class="grid2" style="margin-top:12px;">
+      <div class="card" style="box-shadow:none">
+        <strong>Typical tiers</strong>
+        <ul>
+          <li>Small Pickup (1–3 items)</li>
+          <li>¼ Load</li>
+          <li>½ Load</li>
+          <li>¾ Load</li>
+          <li>Full Load</li>
+        </ul>
+      </div>
+      <div class="card" style="box-shadow:none">
+        <strong>Common add-ons (when applicable)</strong>
+        <ul>
+          <li>Stairs / difficult access</li>
+          <li>Heavy items (pianos, safes, etc.)</li>
+          <li>Construction debris</li>
+          <li>Long carry distance</li>
+        </ul>
+        <p class="small" style="margin-top:10px;">You set the rules here. Keep it honest and consistent.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" class="section card">
+    <h2>Get a Fast Quote</h2>
+    <p class="muted" style="margin-top:6px;">Fill this out, or just text a photo. Either way, we’ll respond fast.</p>
+
+    <!-- Replace action with your form handler (Formspree, Netlify forms, etc.) -->
+    <form action="#" method="post">
+      <div class="formrow">
+        <div>
+          <label class="small">Name</label>
+          <input name="name" placeholder="Your name" required />
+        </div>
+        <div>
+          <label class="small">Phone</label>
+          <input name="phone" placeholder="(000) 000-0000" required />
+        </div>
+      </div>
+
+      <div class="formrow" style="margin-top:10px;">
+        <div>
+          <label class="small">Zip / City</label>
+          <input name="location" placeholder="681xx / Omaha" required />
+        </div>
+        <div>
+          <label class="small">Preferred day/time</label>
+          <input name="time" placeholder="Today after 3pm, tomorrow morning, etc." />
+        </div>
+      </div>
+
+      <div style="margin-top:10px;">
+        <label class="small">What are we hauling?</label>
+        <textarea name="details" placeholder="List items and mention stairs/heavy items."></textarea>
+      </div>
+
+      <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+        <button class="btn" type="submit">Request Quote</button>
+        <span class="small">Or text photos to (000) 000-0000</span>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Trash Knights Junk Removal LLC · Omaha, NE<br/>
+    <span class="small">Replace phone number, hours, and service area as needed.</span>
+  </footer>
+</main>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
